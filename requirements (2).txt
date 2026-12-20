@@ -1,0 +1,8 @@
+streamlit==1.41.1
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+scikit-learn-extra==0.3.0
+kmodes==0.12.2
+plotly==5.24.1
